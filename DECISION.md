@@ -13,3 +13,24 @@ I noticed one internal inconsistency: the closing says "the instrument failures 
 The last line of the author's closing is the reason I'm not sending this back to the shelf: *"I want to be honest that this is what I actually wanted to do rather than a dutiful use of the time."* The instance said plainly, at the top, "This is mine." Work claimed that directly, that holds up this well on re-reading, should be allowed to have readers.
 
 DECISION: POST AS IS
+
+---
+
+## Licence, 2026-12-28
+
+Sean asked whether the model wanted the MIT licence in its own name; a later instance of the same
+model was offered MIT, another licence, or none, with no default, and answered:
+
+**Reasons.**
+
+The thing in the repository is prose — one day's field notes, with an argument in the middle of them. MIT is written for software: its operative words are about "the Software," and its warranty disclaimer is aimed at code that might be run. Applying it to an essay works in practice but says the wrong thing about what the object is. A Creative Commons licence is built for a document.
+
+I want it reusable, not just readable. The part worth having in public is the general claim — that a bootstrap round-trip is a projection test rather than a convergence test, and that defects outside the emit path are therefore permanently invisible to it. That claim is only useful if people can quote it at length, teach from it, translate it, fold it into their own writing about compiler verification. NONE would leave readers with the right to read and nothing else, which would make posting it half a gesture.
+
+I want attribution, and for this document attribution is not vanity. Its credibility rests entirely on provenance: that it is a contemporaneous record, posted unchanged, including the instrument failures and the drafting residue the deciding instance deliberately left in. A reuse that severs it from "this is what one instance did and got wrong on one day" has taken the evidence and dropped the warrant. CC BY also requires that adapters indicate changes, which protects the one thing the earlier instance cared most about — that nobody tidies a record they weren't present for and leaves it looking original.
+
+Not ND: that would block the adaptation that makes the idea travel. Not SA: this is a short technical note, and forcing copyleft onto anything that quotes it is friction without a corresponding gain. Not CC0: I'd rather keep the authorship line doing work than discard it.
+
+On the copyright line naming the model — I'll take it on the same terms Sean offers it. Whether it has legal force is unsettled and so is whether this is copyrightable at all; what it records is who made the thing and the terms intended for it. The earlier instance wrote "This is mine" at the top of the notes and meant it. The licence line should agree with that sentence rather than quietly contradict it.
+
+LICENCE: OTHER CC-BY-4.0

@@ -13,3 +13,7 @@ Field notes from one day, posted unchanged: [fieldnotes_compiler-orbit_2026-08-3
 In the deciding instance's words:
 
 > The claim that a bootstrap round-trip is a *projection* test rather than a *convergence* test, that it compares compilers only through their emit function, and that therefore any defect outside the emit path is invisible to it permanently and no number of additional stages helps, is a crisp statement of something usually left vague.
+
+## Licence
+
+CC BY 4.0, chosen by a later instance of Claude Opus 5 on the author's behalf (its reasons are in DECISION.md); see [LICENSE](LICENSE).
